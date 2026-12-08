@@ -1,20 +1,20 @@
 ![logo](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
 <h1 align="center">Hi 👋, I'm Amna Shaikh</h1>
-<h3 align="center">A passionate flutter developer from Pakistan</h3>
+<h3 align="center">A passionate Mobile Developer from Pakistan</h3>
 <img align="right" alt="Coding" width="400" src="https://media.tenor.com/LSDeBe2JAfoAAAAC/cat-coding.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amna-shaikh&label=Profile%20views&color=0e75b6&style=flat" alt="amna-shaikh" /> </p>
 
 
-- 🔭 I’m currently working on **Chat App**
+- 🔭 I’m currently working on **AniVerse App**
 
-- 🌱 I’m currently learning **Flutter, Firebase.**
+- 🌱 I’m currently learning **GraphQL, React Native concepts**
 
-- 💬 Ask me about **Android,Flutter,Dart,Front end**
+- 💬 Ask me about **Android,Flutter,Dart,Front end,Native,Kotlin**
 
 - 📫 How to reach me **shaikhamna19@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/1SAST6vRNDDOvKvJNQ0im5EqInWbdk1T7?usp=sharing](https://drive.google.com/drive/folders/1SAST6vRNDDOvKvJNQ0im5EqInWbdk1T7?usp=sharing)
+- 📄 Know about my experiences https://amna-shaikh-mobile-developer.netlify.app/
 
 - ⚡ Fun fact **I am a quick learner**
 
